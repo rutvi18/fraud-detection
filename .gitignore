@@ -1,0 +1,13 @@
+# ── OS & Editor ──────────────────────────────────────────────────────────────
+.DS_Store
+Thumbs.db
+*.log
+*.swp
+
+# VS Code — commit if you want shared editor settings, otherwise ignore
+# .vscode/
+
+# IntelliJ IDEA
+.idea/
+*.iml
+*.iws

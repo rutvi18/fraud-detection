@@ -1,0 +1,15 @@
+# ── Dependencies ─────────────────────────────────────────────────────────────
+node_modules/
+
+# ── Build output ─────────────────────────────────────────────────────────────
+dist/
+
+# ── Vite cache ────────────────────────────────────────────────────────────────
+.vite/
+
+# ── Environment files — contain server IPs / secrets ─────────────────────────
+# Commit .env.production.example (with REPLACE_WITH_* placeholders) instead.
+.env.production
+.env.local
+.env.*.local
+.env

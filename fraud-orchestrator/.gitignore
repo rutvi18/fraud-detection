@@ -1,0 +1,15 @@
+# ── Maven build output ────────────────────────────────────────────────────────
+target/
+
+# Compiled classes / JARs
+*.class
+*.jar
+
+# ── Production config — fill in secrets locally, never commit ─────────────────
+# application.properties (dev defaults) → COMMIT
+# application-prod.properties (prod secrets/IPs) → IGNORE
+src/main/resources/application-prod.properties
+
+# IntelliJ IDEA
+.idea/
+*.iml

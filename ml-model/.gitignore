@@ -1,0 +1,22 @@
+# ── Python ────────────────────────────────────────────────────────────────────
+venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+.Python
+*.egg-info/
+
+# ── Large data files — download from Kaggle, do not commit ───────────────────
+data/creditcard.csv
+creditcardfraud.zip
+
+# ── Trained model artifact ───────────────────────────────────────────────────
+# Reproducible by running train.py. Use Git LFS or a model registry (MLflow,
+# GCS bucket) if you need to version it. Commit only if the file is small and
+# you want pinned reproducibility without an external store.
+fraud_model.json
+
+# ── Environment ──────────────────────────────────────────────────────────────
+.env
+.env.local
